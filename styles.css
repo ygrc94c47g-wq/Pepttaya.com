@@ -630,18 +630,6 @@ html.gate-open .floating-whatsapp { z-index: 1010; }
   border-radius: 999px; padding: 4px 12px; font-size: .82rem; font-weight: 600;
 }
 
-.tempo-legend {
-  background: rgba(7, 28, 63, .55);
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
-  border-radius: 12px;
-  padding: 16px 18px;
-  margin: 0 0 1.6rem;
-  color: var(--muted); font-size: .95rem;
-}
-.tempo-legend strong { color: #fff; font-weight: 600; }
-.tempo-legend p { margin: 0; }
-.tempo-legend p + p { margin-top: .45rem; }
 
 .day-tabs {
   display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch;
@@ -710,10 +698,9 @@ html.gate-open .floating-whatsapp { z-index: 1010; }
 .ex-title { flex: 1; min-width: 0; }
 .ex-title h3 { font-family: var(--font-sans); font-size: 1.02rem; font-weight: 600; margin: 0 0 6px; line-height: 1.3; hyphens: none; -webkit-hyphens: none; overflow-wrap: normal; }
 .ex-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
-.ex-scheme, .ex-tempo {
+.ex-scheme {
   color: var(--muted); font-size: .88rem; font-weight: 500;
 }
-.ex-tempo { font-variant-numeric: tabular-nums; }
 .superset-badge {
   display: inline-flex; align-items: center;
   background: linear-gradient(135deg, var(--gold-soft), var(--gold));
