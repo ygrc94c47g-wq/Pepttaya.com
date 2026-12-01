@@ -61,6 +61,31 @@
     });
   }
 
+  function cardName(card) {
+    return (card.getAttribute('data-name') || '').trim();
+  }
+
+  function cardId(card) {
+    return (card.getAttribute('data-ex') || '').trim();
+  }
+
+  function getLog(bucket, card) {
+    if (!bucket) return undefined;
+    var name = cardName(card);
+    var id = cardId(card);
+    if (name && bucket[name]) return bucket[name];
+    if (id && bucket[id]) return bucket[id];
+    return undefined;
+  }
+
+  function putLog(bucket, card, data) {
+    var name = cardName(card);
+    var id = cardId(card);
+    if (name) bucket[name] = data;
+    else if (id) bucket[id] = data;
+  }
+
+
   function formatLast(set) {
     if (!set) return '';
     var w = (set.weight || '').trim();
@@ -92,8 +117,7 @@
     var day = panel.getAttribute('data-day');
     var state = dayState(store, day);
     $$('.ex-card', panel).forEach(function (card) {
-      var id = card.getAttribute('data-ex');
-      applyExercise(card, state.now[id], state.last[id]);
+      applyExercise(card, getLog(state.now, card), getLog(state.last, card));
     });
   }
 
@@ -102,8 +126,7 @@
     var day = panel.getAttribute('data-day');
     var state = dayState(store, day);
     $$('.ex-card', panel).forEach(function (card) {
-      var id = card.getAttribute('data-ex');
-      state.now[id] = readExercise(card);
+      putLog(state.now, card, readExercise(card));
     });
     state.updatedAt = new Date().toISOString();
     saveStore(store);
@@ -116,11 +139,10 @@
     var snapshot = {};
     var any = false;
     $$('.ex-card', panel).forEach(function (card) {
-      var id = card.getAttribute('data-ex');
       var data = readExercise(card);
-      snapshot[id] = data;
+      putLog(snapshot, card, data);
       if (hasAnyValue(data)) any = true;
-      state.now[id] = emptySets(setCount(card));
+      putLog(state.now, card, emptySets(setCount(card)));
     });
     if (any) {
       state.last = snapshot;
@@ -148,8 +170,7 @@
       var dayLabel = panel.getAttribute('data-day-label') || day;
       var state = prog[day] || { now: {}, last: {} };
       $$('.ex-card', panel).forEach(function (card) {
-        var id = card.getAttribute('data-ex');
-        var name = card.getAttribute('data-name') || id;
+        var name = cardName(card) || cardId(card);
         function addSession(session, data, savedAt) {
           if (!data || !data.sets) return;
           data.sets.forEach(function (set, i) {
@@ -162,8 +183,8 @@
             ]);
           });
         }
-        addSession('Last time', state.last[id], state.lastAt || '');
-        addSession('Current', state.now[id], state.updatedAt || '');
+        addSession('Last time', getLog(state.last, card), state.lastAt || '');
+        addSession('Current', getLog(state.now, card), state.updatedAt || '');
       });
     });
 
