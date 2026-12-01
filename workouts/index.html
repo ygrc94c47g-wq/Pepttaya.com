@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workouts | Pepttaya Labs</title>
+    <meta name="description" content="Training programs hosted by Pepttaya Labs, starting with Bro Split Built by Fat, a 5-day split.">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <meta name="theme-color" content="#000f2a">
+    <link rel="canonical" href="https://pepttaya.com/workouts">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pepttaya.com/workouts">
+    <meta property="og:title" content="Workouts | Pepttaya Labs">
+    <meta property="og:description" content="Training programs hosted by Pepttaya Labs, starting with Bro Split Built by Fat, a 5-day split.">
+    <meta property="og:image" content="https://pepttaya.com/assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script>
+      (function() {
+        var d = document.documentElement;
+        try {
+          if (!localStorage.getItem('pepttaya_gate_v1')) {
+            d.classList.add('gate-open');
+          }
+        } catch(e) {
+          d.classList.add('gate-open');
+        }
+      })();
+    </script>
+  </head>
+  <body class="workouts-page">
+    <div class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-desc" tabindex="-1">
+      <div class="gate-glow" aria-hidden="true"></div>
+      <div class="gate-card">
+        <img src="/assets/logo.png" alt="Pepttaya logo" class="gate-logo" width="140" height="147">
+        <h2 class="gate-title" id="gate-title">Before you enter</h2>
+        <p class="gate-desc" id="gate-desc">You must be 21 years of age or older to enter this site. Please confirm below and accept our Terms of Service to continue.</p>
+        <label class="gate-check" for="gate-age">
+          <input type="checkbox" id="gate-age">
+          <span class="gate-box" aria-hidden="true"></span>
+          <span class="gate-label">I confirm I am 21 years of age or older</span>
+        </label>
+        <label class="gate-check" for="gate-tos">
+          <input type="checkbox" id="gate-tos">
+          <span class="gate-box" aria-hidden="true"></span>
+          <span class="gate-label">I have read and accept the <a href="/terms.html" id="gate-tos-link">Terms of Service</a></span>
+        </label>
+        <button type="button" class="btn btn-gold gate-enter" id="gate-enter" disabled aria-disabled="true">Enter</button>
+        <a href="https://www.google.com" class="gate-leave">Leave</a>
+      </div>
+    </div>
+
+    <div class="notice-bar">For laboratory research use only. Not for human or veterinary use.</div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="/" class="brand" aria-label="Pepttaya home">
+          <img src="/assets/logo.png" alt="Pepttaya logo" class="brand-logo" width="51" height="53">
+          <span class="brand-name">Pepttaya</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav">
+          <div class="nav-group">
+            <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-shop">Shop <span class="nav-chevron" aria-hidden="true"></span></button>
+            <div class="nav-sub" id="nav-shop">
+              <a href="/#available">Available</a>
+              <a href="/#order">How to order</a>
+              <a href="/#payments">Payments</a>
+              <a href="/#delivery">Deliveries</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-about">About <span class="nav-chevron" aria-hidden="true"></span></button>
+            <div class="nav-sub" id="nav-about">
+              <a href="/#why">Why us</a>
+              <a href="/#testing">Lab testing</a>
+              <a href="/#behind-scenes">Behind the scenes</a>
+              <a href="/#faq">FAQ</a>
+              <a href="/#contact">Contact</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-fitness">Fitness <span class="nav-chevron" aria-hidden="true"></span></button>
+            <div class="nav-sub" id="nav-fitness">
+              <a href="/guide">Guide</a>
+              <a href="/workouts">Workouts</a>
+            </div>
+          </div>
+          <a href="https://wa.me/447365234742" class="nav-cta" target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="workouts-main">
+      <div class="workouts-wrap">
+        <header class="workouts-hero">
+          <p class="workouts-kicker">Fitness</p>
+          <h1>Workouts</h1>
+          <p class="workouts-lede">Training splits you can follow in the gym. More programs can be added here over time. This is separate from the <a href="/guide">weight loss guide</a>.</p>
+        </header>
+
+        <div class="workout-cards">
+          <a class="workout-card" href="/workouts/bro-split-built-by-fat">
+            <div class="workout-meta">
+              <span class="workout-chip">5 days</span>
+            </div>
+            <h2>Bro Split Built by Fat</h2>
+            <p>A 5-day split: Chest, Legs, Shoulders, Back and Arms. Open the program for the full sessions, tempo notes and an optional log on your phone.</p>
+            <span class="btn btn-gold">View the program</span>
+          </a>
+        </div>
+
+        <p class="workouts-back"><a href="/" class="btn btn-ghost">Back to Pepttaya Labs</a></p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="/assets/logo.png" alt="Pepttaya logo" width="40" height="42">
+          <span>Pepttaya Labs</span>
+        </div>
+        <p class="disclaimer">All products are sold strictly for laboratory research use only. Not for human or veterinary use, and not for use as food, drugs, or cosmetics. Buyers are responsible for complying with the laws that apply where they are.</p>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/guide">Guide</a>
+          <a href="/workouts">Workouts</a>
+          <a href="/terms.html">Terms</a>
+          <a href="https://wa.me/447365234742" target="_blank" rel="noopener">WhatsApp +44 7365 234742</a>
+        </div>
+        <p class="copy">&copy; <span id="year">2026</span> Pepttaya Labs. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a class="floating-whatsapp" href="https://wa.me/447365234742" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+    </a>
+
+    <script src="/script.js"></script>
+    <script src="/gate.js"></script>
+  </body>
+</html>

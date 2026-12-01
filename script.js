@@ -3,16 +3,53 @@
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
   if (toggle && nav) {
+    function closeMenu() {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+    function closeGroups() {
+      nav.querySelectorAll('.nav-group').forEach(function (g) {
+        g.classList.remove('is-open');
+        var b = g.querySelector('.nav-group-btn');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+    }
     toggle.addEventListener('click', function () {
       var open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open);
       toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      if (!open) closeGroups();
     });
     nav.querySelectorAll('a').forEach(function (a) {
       a.addEventListener('click', function () {
-        nav.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
+        closeMenu();
+        closeGroups();
       });
+    });
+    nav.querySelectorAll('.nav-group').forEach(function (g) {
+      var btn = g.querySelector('.nav-group-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var willOpen = !g.classList.contains('is-open');
+        nav.querySelectorAll('.nav-group').forEach(function (other) {
+          if (other !== g) {
+            other.classList.remove('is-open');
+            var b = other.querySelector('.nav-group-btn');
+            if (b) b.setAttribute('aria-expanded', 'false');
+          }
+        });
+        g.classList.toggle('is-open', willOpen);
+        btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) closeGroups();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closeGroups(); closeMenu(); }
     });
   }
 
