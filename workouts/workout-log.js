@@ -230,6 +230,34 @@
     return $('.day-tab[aria-controls="' + id + '"]');
   }
 
+
+  function initFormLightbox() {
+    var box = document.getElementById("form-lightbox");
+    if (!box) return;
+    var img = box.querySelector("img");
+    var cap = box.querySelector(".form-lightbox-caption");
+    var closeBtn = box.querySelector(".form-lightbox-close");
+    document.querySelectorAll(".ex-form-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var src = btn.getAttribute("data-form");
+        var thumb = btn.querySelector("img");
+        img.src = src;
+        img.alt = thumb ? thumb.alt : "";
+        cap.textContent = btn.getAttribute("data-caption") || "";
+        if (typeof box.showModal === "function") box.showModal();
+        else box.setAttribute("open", "");
+      });
+    });
+    function closeBox() {
+      if (typeof box.close === "function") box.close();
+      else box.removeAttribute("open");
+    }
+    if (closeBtn) closeBtn.addEventListener("click", closeBox);
+    box.addEventListener("click", function (e) {
+      if (e.target === box) closeBox();
+    });
+  }
+
   function initTabs() {
     var tabs = $$('.day-tab');
     if (!tabs.length) return;
@@ -290,9 +318,10 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { initTabs(); initLog(); });
+    document.addEventListener('DOMContentLoaded', function () { initTabs(); initLog(); initFormLightbox(); });
   } else {
     initTabs();
     initLog();
+    initFormLightbox();
   }
 })();

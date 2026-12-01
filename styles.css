@@ -786,7 +786,7 @@ html.gate-open .floating-whatsapp { z-index: 1010; }
 .nav-sub {
   display: none;
   position: absolute; top: calc(100% + 12px); left: 0;
-  min-width: 220px;
+  min-width: 280px;
   background: #07162f;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -823,3 +823,79 @@ html.gate-open .floating-whatsapp { z-index: 1010; }
   }
   .site-nav .nav-sub a:last-child { border-bottom: 0; }
 }
+
+
+.ex-form-btn {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 16px;
+  cursor: zoom-in;
+  overflow: hidden;
+  line-height: 0;
+  box-shadow: 0 0 0 1px rgba(249, 179, 29, .3);
+}
+.ex-form-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.ex-form-btn img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  background: #000f2a;
+}
+@media (max-width: 360px) {
+  .ex-form-btn, .ex-form-btn img { width: 64px; height: 64px; }
+}
+
+.form-lightbox {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: #000f2a;
+  padding: 28px 20px 18px;
+  color: var(--text);
+  max-width: calc(100vw - 32px);
+}
+.form-lightbox::backdrop { background: rgba(0, 8, 24, .8); }
+.form-lightbox img {
+  width: min(320px, 72vw);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 22px;
+}
+.form-lightbox-caption {
+  text-align: center;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: .95rem;
+}
+.form-lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  color: var(--gold);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.form-lightbox-close:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.form-credits {
+  color: var(--muted);
+  font-size: .82rem;
+  margin: 1.6rem 0 0;
+}
+
+.nav-sub { min-width: 280px; }
