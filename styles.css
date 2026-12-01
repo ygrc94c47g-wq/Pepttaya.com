@@ -701,6 +701,16 @@ html.gate-open .floating-whatsapp { z-index: 1010; }
 .ex-scheme {
   color: var(--muted); font-size: .88rem; font-weight: 500;
 }
+.ex-timing {
+  color: var(--muted); font-size: .8rem; font-weight: 400;
+  margin: 6px 0 0; line-height: 1.45;
+}
+.timing-legend {
+  color: var(--muted); font-size: .95rem;
+  margin: 0 0 1.2rem;
+}
+.timing-legend p { margin: 0; }
+
 .superset-badge {
   display: inline-flex; align-items: center;
   background: linear-gradient(135deg, var(--gold-soft), var(--gold));
