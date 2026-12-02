@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weight Loss Guide | Pepttaya Labs</title>
+    <meta name="description" content="A practical weight loss guide by Built From Fat, covering food, training and everyday habits. Hosted by Pepttaya Labs.">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <meta name="theme-color" content="#000f2a">
+    <link rel="canonical" href="https://pepttaya.com/guide">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://pepttaya.com/guide">
+    <meta property="og:title" content="Weight Loss Guide | Pepttaya Labs">
+    <meta property="og:description" content="A practical weight loss guide by Built From Fat, covering food, training and everyday habits. Hosted by Pepttaya Labs.">
+    <meta property="og:image" content="https://pepttaya.com/assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function() {
+        var d = document.documentElement;
+        try {
+          if (!localStorage.getItem('pepttaya_gate_v1')) {
+            d.classList.add('gate-open');
+          }
+        } catch(e) {
+          d.classList.add('gate-open');
+        }
+      })();
+    </script>
+  </head>
+
+  <body class="guide-page">
+    <div class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-desc" tabindex="-1">
+      <div class="gate-glow" aria-hidden="true"></div>
+      <div class="gate-card">
+        <img src="assets/logo.png" alt="Pepttaya logo" class="gate-logo" width="140" height="147">
+        <h2 class="gate-title" id="gate-title">Before you enter</h2>
+        <p class="gate-desc" id="gate-desc">You must be 21 years of age or older to enter this site. Please confirm below and accept our Terms of Service to continue.</p>
+        <label class="gate-check" for="gate-age">
+          <input type="checkbox" id="gate-age">
+          <span class="gate-box" aria-hidden="true"></span>
+          <span class="gate-label">I confirm I am 21 years of age or older</span>
+        </label>
+        <label class="gate-check" for="gate-tos">
+          <input type="checkbox" id="gate-tos">
+          <span class="gate-box" aria-hidden="true"></span>
+          <span class="gate-label">I have read and accept the <a href="terms.html" id="gate-tos-link">Terms of Service</a></span>
+        </label>
+        <button type="button" class="btn btn-gold gate-enter" id="gate-enter" disabled aria-disabled="true">Enter</button>
+        <a href="https://www.google.com" class="gate-leave">Leave</a>
+      </div>
+    </div>
+
+    <div class="notice-bar">For laboratory research use only. Not for human or veterinary use.</div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Pepttaya home">
+          <img src="assets/logo.png" alt="Pepttaya logo" class="brand-logo" width="51" height="53">
+          <span class="brand-name">Pepttaya</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav">
+          <div class="nav-group">
+            <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-shop">Shop <span class="nav-chevron" aria-hidden="true"></span></button>
+            <div class="nav-sub" id="nav-shop">
+              <a href="/#available">Available</a>
+              <a href="/#order">How to order</a>
+              <a href="/#payments">Payments</a>
+              <a href="/#delivery">Deliveries</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-about">About <span class="nav-chevron" aria-hidden="true"></span></button>
+            <div class="nav-sub" id="nav-about">
+              <a href="/#why">Why us</a>
+              <a href="/#testing">Lab testing</a>
+              <a href="/#behind-scenes">Behind the scenes</a>
+              <a href="/#faq">FAQ</a>
+              <a href="/#contact">Contact</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-fitness">Fitness <span class="nav-chevron" aria-hidden="true"></span></button>
+            <div class="nav-sub" id="nav-fitness">
+              <a href="/guide">My Story &amp; Weight Loss Guide</a>
+              <a href="/workouts">My Current Workouts</a>
+            </div>
+          </div>
+          <a href="https://wa.me/447365234742" class="nav-cta" target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="guide-main">
+      <article class="guide-article">
+        <header class="guide-hero">
+          <p class="guide-kicker">Built From Fat</p>
+          <h1>Weight loss guide</h1>
+          <p class="guide-byline">By <a href="https://www.instagram.com/builtfromfat/" target="_blank" rel="noopener">Built From Fat</a> &middot; <a href="https://www.instagram.com/builtfromfat/" target="_blank" rel="noopener">@builtfromfat</a></p>
+          <p class="guide-lede">A straightforward approach to food, training and habits you can actually keep. The wording here has been rewritten for the web; the practical advice is the same.</p>
+        </header>
+
+        <p>I once weighed 145&nbsp;kg. Today I weigh 79&nbsp;kg. I remember hiding in loose clothes, steering clear of the gym and telling myself I would start later. This guide gathers the habits that helped me turn that around, along with clear steps you can use if you are ready to begin.</p>
+        <p>The goal is to lose fat, get stronger and build a routine that does not collapse after a week. That usually means eating an amount you can sustain, making sure protein is adequate, moving often and judging change over weeks rather than days. You do not have to rebuild your entire life on a Monday morning.</p>
+        <p>Treat this as a starting map, not a personal prescription. Your calorie needs, fitness, health and pace of change will not match mine exactly. The numbers below are my journey only. They are not a promise, a typical result, or a deadline for yours.</p>
+
+        <aside class="guide-caveat" id="who-this-is-for">
+          <h2>Who this is for</h2>
+          <p>This is general guidance for adults who are just getting started. If you are under 18, pregnant or breastfeeding, have a history of an eating disorder, or live with a condition that food or exercise could affect, get personal advice before using a calorie deficit. If you take medication that may need reviewing as your eating or activity changes, speak to a clinician first.</p>
+        </aside>
+
+        <nav class="guide-toc" aria-label="Contents">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#my-story"><span class="toc-num">01</span> My story</a></li>
+            <li><a href="#calorie-target"><span class="toc-num">02</span> Your calorie target</a></li>
+            <li><a href="#protein"><span class="toc-num">03</span> Protein and balanced meals</a></li>
+            <li><a href="#everyday-meals"><span class="toc-num">04</span> Everyday meals</a></li>
+            <li><a href="#real-life"><span class="toc-num">05</span> Cravings and real life</a></li>
+            <li><a href="#progress"><span class="toc-num">06</span> Checking progress</a></li>
+            <li><a href="#movement"><span class="toc-num">07</span> Walking and cardio</a></li>
+            <li><a href="#strength"><span class="toc-num">08</span> A first gym routine</a></li>
+            <li><a href="#consistency"><span class="toc-num">09</span> A routine that lasts</a></li>
+            <li><a href="#first-month"><span class="toc-num">10</span> Your first month</a></li>
+            <li><a href="#sources"><span class="toc-num"></span> Sources</a></li>
+          </ol>
+        </nav>
+
+        <section class="guide-section" id="my-story">
+          <h2><span class="sec-num">01</span> My story</h2>
+          <h3>Where I started</h3>
+          <p>At my heaviest, most of my day happened online. I played League of Legends, talked to friends on TeamSpeak and felt far more at ease behind a screen than I did in the real world. Sugary drinks, takeaways and constant snacking had quietly become the default.</p>
+          <p>A trip to Reading Festival forced the issue. I was hot, uncomfortable and very aware of myself. That weekend made it hard to ignore how much my weight was shaping the way I lived. I wanted to go out and feel ordinary in my own skin.</p>
+
+          <div class="journey-stats" role="group" aria-label="Weight change from 145 kilograms to 79 kilograms">
+            <div class="journey-stat">
+              <span class="journey-stat-value">145&nbsp;kg</span>
+              <span class="journey-stat-label">At my heaviest</span>
+            </div>
+            <span class="journey-stat-arrow" aria-hidden="true">→</span>
+            <div class="journey-stat">
+              <span class="journey-stat-value">79&nbsp;kg</span>
+              <span class="journey-stat-label">Today</span>
+            </div>
+          </div>
+          <p class="journey-note">This is one person’s change over time. It is not a product result, a typical outcome, or a timeline for anyone else.</p>
+
+          <h3>The first changes were ordinary</h3>
+          <p>I drank fewer sugary drinks, started leaving the house more and simply began to move. I did not walk into a gym feeling brave. I felt awkward at first, and confidence arrived only after I had shown up enough times.</p>
+          <p>Lifting became a central part of the week. So did simpler cooking, a bit of planning and learning how to enjoy food without handing every decision to a craving. I still make space for treats. What matters is having a structure I can come back to.</p>
+          <h3>Make the plan easier to follow</h3>
+          <p>ADHD makes planning and remembering meals harder for me. Alarms and repeatable routines help. If you also skip meals, get distracted or only think about food when you are already starving, start by reducing those decisions.</p>
+          <p>You can take your health seriously without talking down to the person you used to be.</p>
+        </section>
+
+        <section class="guide-section" id="calorie-target">
+          <h2><span class="sec-num">02</span> Your calorie target</h2>
+          <p>Calories are a measure of energy. A deficit simply means that, over time, you take in less energy than your body uses. The same daily intake can produce loss for one person and gain for another. There is no single number that works for everyone. <a href="#sources">[1, 2]</a></p>
+          <h3>1. Understand your starting point</h3>
+          <p>Log a typical week of food and drink, weekends included. A diary or app plus a kitchen scale can help. Count oils, sauces, milk in tea or coffee, snacks and alcohol. If you weigh food raw, use a raw entry; if you weigh it cooked, use a cooked one.</p>
+          <p>A food log tells you what you ate. It does not prove how much you burn. An adult calculator such as the <a href="https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner" target="_blank" rel="noopener">NIDDK Body Weight Planner</a> can give a starting estimate of your needs. Check that estimate against the trend on the scale rather than treating it as a fixed truth. <a href="#sources">[2]</a></p>
+          <h3>2. Choose a deficit you can live with</h3>
+          <p>A sensible opening move is a modest cut from estimated maintenance, often about 300 to 500&nbsp;kcal a day. Do not pick the smallest intake you can endure. You still need enough food to work, train and recover.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <caption>Worked example only, not a personal target.</caption>
+              <thead>
+                <tr><th>Worked example only</th><th>Daily energy</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Estimated maintenance</td><td>2,500 kcal</td></tr>
+                <tr><td>Initial reduction</td><td>300 kcal</td></tr>
+                <tr><td>Starting intake</td><td>2,200 kcal</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>This illustration is not your prescription. If 2,500&nbsp;kcal happens to be what you were eating while still gaining, subtracting 300 does not automatically create a deficit.</p>
+          <h3>3. Review instead of constantly cutting</h3>
+          <p>Stay with a consistent plan for about three weeks and look at the weight trend, hunger, energy and training. If things are moving in the right direction and you feel well, keep going. If nothing is changing, use the checks in the progress section before you make a small adjustment.</p>
+          <h3>If tracking is not a good fit</h3>
+          <p>Build regular meals around protein, vegetables or fruit, a reasonable serving of starch and some fat. Cut back on obvious extras such as sugary drinks and frequent unplanned snacks. You can then adjust portions based on progress without logging every bite. If tracking starts to feel distressing or compulsive, step away from it and get support.</p>
+        </section>
+
+        <section class="guide-section" id="protein">
+          <h2><span class="sec-num">03</span> Protein and balanced meals</h2>
+          <p>Protein helps with muscle repair and makes it easier to keep muscle while you lose weight, particularly if you are strength training. It can also leave meals more filling. It deserves attention, but it is only one part of a solid diet. <a href="#sources">[3]</a></p>
+          <h3>A useful starting range</h3>
+          <p>For healthy adults who train, about 1.4 to 2.0&nbsp;g of protein per kilogram of body weight each day is a commonly used range. At 80&nbsp;kg, that works out at roughly 112 to 160&nbsp;g a day. Share it across meals in a way that suits your appetite. <a href="#sources">[3]</a></p>
+          <p>At a much higher body weight, multiplying your full weight can produce an unnecessarily high target. A dietitian can help set a more appropriate amount. Get personal advice if you have kidney disease or another condition that changes protein needs.</p>
+          <h3>Carbohydrates are not the enemy</h3>
+          <p>You can lose fat while still eating rice, bread and potatoes. Keep protein fairly steady, then change the size of carbohydrate and fat portions to fit your calorie target and what you like to eat. Dropping either food group is not a requirement.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <thead>
+                <tr><th>Nutrient</th><th>What it contributes</th><th>Simple food choices</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Protein</td><td>Muscle repair and maintenance</td><td>Chicken, lean mince, eggs, yoghurt, beans, tofu, tuna</td></tr>
+                <tr><td>Carbohydrate</td><td>Energy for daily life and training</td><td>Rice, potatoes, oats, bread, fruit</td></tr>
+                <tr><td>Fat</td><td>Essential fats and vitamin absorption</td><td>Olive oil, nuts, seeds, avocado</td></tr>
+                <tr><td>Fibre</td><td>Digestion and satisfying meals</td><td>Vegetables, fruit, beans, wholegrains</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Whole foods first</h3>
+          <p>I lean on simple food: eggs, meat, rice, fruit and vegetables. I do not enjoy most fish, so a useful plan for me has to include other options. You do not need to force down foods you dislike in order to make progress.</p>
+          <p>Protein powder can be handy if you struggle to hit your target, but it is optional. It does not stand in for varied meals, and it will not rescue a weak routine. Build the food habits first.</p>
+          <p>Give each main meal a job: a protein source, some produce, a carbohydrate portion and an appropriate amount of fat.</p>
+        </section>
+
+        <section class="guide-section" id="everyday-meals">
+          <h2><span class="sec-num">04</span> Everyday meals</h2>
+          <p>Pick a handful of meals you like and can prepare without much fuss. Repeating them makes shopping and portions easier. Frozen vegetables, tinned beans and microwave rice are all fair game.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <caption>These are meal ideas, not a complete daily calorie prescription. Together the four examples come to about 1,730&nbsp;kcal and 139&nbsp;g of protein. Add, drop or resize items to match your needs. Brands, egg size, cooking methods and sauces will change the totals; check packaging if you track.</caption>
+              <thead>
+                <tr><th>Meal</th><th>Example portion</th><th>Approximate kcal / protein</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Breakfast</td><td>2 eggs, 2 slices wholemeal toast (80&nbsp;g), 1 orange</td><td>430 / 22&nbsp;g</td></tr>
+                <tr><td>Lunch</td><td>150&nbsp;g cooked chicken breast, 150&nbsp;g cooked rice, 200&nbsp;g vegetables, 5&nbsp;g olive oil</td><td>550 / 54&nbsp;g</td></tr>
+                <tr><td>Dinner</td><td>150&nbsp;g raw 5% beef mince, 300&nbsp;g raw potato, 200&nbsp;g vegetables, 5&nbsp;g olive oil</td><td>550 / 42&nbsp;g</td></tr>
+                <tr><td>Snack</td><td>200&nbsp;g plain 0% Greek yoghurt, 100&nbsp;g berries, 10&nbsp;g honey</td><td>200 / 21&nbsp;g</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Keep a practical shopping list</h3>
+          <p>For protein: eggs, chicken, lean mince, plain Greek yoghurt, beans or tofu. For carbohydrates: oats, rice, potatoes and wholemeal bread. Add fruit, frozen vegetables, salad and a measured fat source such as olive oil. Keep the seasonings and sauces you actually enjoy.</p>
+          <h3>Use a short prep habit</h3>
+          <p>Decide on two main meals before you shop. Cook a few portions when you have time, refrigerate them promptly and follow food-safety advice for storage and reheating. Keep one easy fallback, such as eggs on toast or beans with microwave rice.</p>
+          <h3>Leave room for food you enjoy</h3>
+          <p>I would rather plan a treat than pretend I will never want one again. Serve a portion, enjoy it and move on. Food marketed as “healthy” still contains calories, and a small treat does not make a whole day unhealthy.</p>
+          <p>The best meal plan is one you can afford, cook and repeat in an ordinary busy week.</p>
+        </section>
+
+        <section class="guide-section" id="real-life">
+          <h2><span class="sec-num">05</span> Cravings and real life</h2>
+          <p>Cravings are normal. So is genuine hunger. Before you decide you simply need more willpower, check whether you have under-eaten, left too long between meals, or made the plan too tight.</p>
+          <h3>Have a response ready</h3>
+          <p>If you are hungry, eat a proper meal or a filling snack. Greek yoghurt with fruit or a little honey works for me. Eggs on toast, fruit with yoghurt, or leftovers can also help.</p>
+          <p>If it is boredom or habit, pause and change the scene for a few minutes. Take a short walk, make a drink or leave the kitchen, then decide whether you still want the food. That pause is not a rule that you must ignore hunger.</p>
+          <p>If you want a particular treat, have a portion on purpose. Eating from a plate or bowl makes the amount easier to judge than grazing from a packet. Keep everyday choices within easy reach, and keep foods you tend to eat automatically a little less visible. <a href="#sources">[4]</a></p>
+          <h3>Eating out and weekends</h3>
+          <p>Looking at the menu in advance can help. Choose a meal you actually want, include protein where you can, and think about extras such as starters, sauces, drinks and dessert. You do not have to order every extra every time.</p>
+          <p>Eat as usual earlier in the day. Arriving extremely hungry makes decisions harder. After a larger meal, go back to your normal routine rather than skipping food or adding punishing cardio.</p>
+          <h3>One meal is not the whole week</h3>
+          <p>A bigger meal can shrink your weekly deficit, but it does not automatically cancel it. For example, six days at a 300&nbsp;kcal deficit add up to 1,800&nbsp;kcal. A seventh day 600&nbsp;kcal above maintenance would still leave a theoretical weekly deficit of 1,200&nbsp;kcal. Real energy use varies, so this is an illustration, not a prediction of what the scale will do.</p>
+          <p>A setback needs a next step, not a punishment. Make the following meal a normal one.</p>
+          <p>If you regularly feel out of control around food, binge, or compensate by restricting or over-exercising, seek help from a qualified professional. Tighter rules are not always the answer.</p>
+        </section>
+
+        <section class="guide-section" id="progress">
+          <h2><span class="sec-num">06</span> Checking progress</h2>
+          <p>Body weight moves from day to day. Salt, carbohydrate intake, digestion, menstrual cycles and hard training can all change the number without a matching change in body fat. A single weigh-in cannot tell the whole story.</p>
+          <h3>Keep the conditions consistent</h3>
+          <p>Use the same scales on a firm, level surface. Weigh in the morning after using the toilet and before food or drink, in similar clothing. I have used checks every three to five days. Pick a frequency you can handle calmly.</p>
+          <p>If regular weighing feels fine, average several readings each week and compare those weekly averages. If you prefer once a week, use the same day and look across a longer stretch. If the scale causes distress, use other measures and get appropriate support.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <caption>Illustrative data only: week three opens higher than week two finished, while the overall average still trends down.</caption>
+              <thead>
+                <tr><th>Week</th><th>Example readings in kg</th><th>Weekly average</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>90.4, 90.0, 90.2</td><td>90.2 kg</td></tr>
+                <tr><td>2</td><td>90.1, 89.8, 89.8</td><td>89.9 kg</td></tr>
+                <tr><td>3</td><td>90.0, 89.6, 89.5</td><td>89.7 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Track more than weight</h3>
+          <p>Notice how clothes fit, your energy and your strength. If it helps, measure your waist at the same point every few weeks and take monthly photos in similar lighting. You do not need to track everything.</p>
+          <h3>If progress seems stuck</h3>
+          <p>Give it about three consistent weeks before you react, or longer if fluid shifts may be hiding the trend. Check portions, oils, drinks, weekends and whether daily movement has dropped. Look at sleep and recovery as well.</p>
+          <p>If weight and waist are both flat and the plan really has been consistent, make one modest change: for example, reduce intake by about 100 to 200&nbsp;kcal a day, or add a walk you can keep up. Reassess before changing anything else. If energy, hunger or training are already poor, get advice rather than cutting further.</p>
+        </section>
+
+        <section class="guide-section" id="movement">
+          <h2><span class="sec-num">07</span> Walking and cardio</h2>
+          <p>Walking is useful because it is accessible and easy to repeat. That does not mean 10,000 steps is a universal maintenance level, and you do not need 14,000 or 15,000 steps before fat loss can occur. What matters is the energy balance of your whole routine.</p>
+          <h3>Start from where you are</h3>
+          <p>Track a normal week of walking. If you average 3,000 steps, a first target around 4,000 may be more useful than jumping straight to 10,000. Add short walks and build gradually as your joints, fitness and diary allow.</p>
+          <p>A walk after lunch, a few minutes outside between tasks, or walking part of a journey all count. If walking is uncomfortable, try a suitable alternative such as cycling, swimming or seated exercise.</p>
+          <h3>How I use the treadmill</h3>
+          <p>I like finishing a gym session with an incline walk. One setting I have used is 30 minutes at 3&nbsp;mph, roughly 4.8&nbsp;km/h, on a 12% incline. That is demanding, so treat it as my example, not a beginner requirement.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <thead>
+                <tr><th>Starting point</th><th>Practical approach</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>New to cardio</td><td>Try 10 minutes at a comfortable speed and a low or flat incline.</td></tr>
+                <tr><td>Building confidence</td><td>Increase duration gradually before making it much steeper or faster.</td></tr>
+                <tr><td>More experienced</td><td>Adjust time, pace and incline to suit fitness and recovery.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Choose settings that let you walk with control. If you have to hang on to the rails, lower the speed or the incline. Stop if you feel faint, or if you have chest pain or unusual breathlessness.</p>
+          <h3>A broader weekly target</h3>
+          <p>For general health, adults should work towards at least 150 minutes of moderate activity each week, plus strength work on at least two days. Moderate effort makes you breathe harder while you can still hold a conversation. Build up gradually. <a href="#sources">[5]</a></p>
+          <p>Cardio supports health and energy use. You do not need two sessions a day or a particular calorie burn. Machine and watch estimates are rough, so do not automatically eat back every calorie they display.</p>
+        </section>
+
+        <section class="guide-section" id="strength">
+          <h2><span class="sec-num">08</span> A first gym routine</h2>
+          <p>The first aim is to learn the movements and feel comfortable coming back. Machines are a perfectly good place to start. Ask gym staff to show you the seat settings and safe technique rather than guessing.</p>
+          <p>Begin with two sessions on non-consecutive days. If recovery is good, build to three, for example Monday, Wednesday and Friday. Repeat the routine below. Walk or do other comfortable activity on the days in between.</p>
+          <h3>How hard to work</h3>
+          <p>Warm up with five to ten minutes of easy movement and a few lighter practice sets. Choose a load that leaves about two or three good repetitions still possible at the end of each set. Move with control through a comfortable range. Rest for around one to two minutes, or longer when you need it.</p>
+          <h3>How to progress</h3>
+          <p>Write down the weight and the repetitions. When you can complete the top of the range on every set with steady technique for two sessions, try the smallest available increase. The repetitions may drop back towards the lower end. That is fine.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <caption>This is a starter routine, not an individual programme. Adjust it for injuries, mobility, equipment and recovery. Muscle soreness is not the measure of a good session. A working set is the set you count after warming up. A repetition is one complete movement.</caption>
+              <thead>
+                <tr><th>Exercise</th><th>Working sets and reps</th><th>Main focus</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Leg press</td><td>2 × 8 to 12</td><td>Legs and glutes</td></tr>
+                <tr><td>Seated leg curl</td><td>2 × 10 to 15</td><td>Back of thighs</td></tr>
+                <tr><td>Machine chest press</td><td>2 × 8 to 12</td><td>Chest and arms</td></tr>
+                <tr><td>Lat pulldown</td><td>2 × 8 to 12</td><td>Back and arms</td></tr>
+                <tr><td>Seated cable row</td><td>2 × 8 to 12</td><td>Back</td></tr>
+                <tr><td>Machine shoulder press</td><td>1 to 2 × 8 to 12</td><td>Shoulders</td></tr>
+                <tr><td>Controlled sit-ups or dead bugs</td><td>2 × 8 to 12</td><td>Trunk control</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>If the full routine feels like too much, begin with one working set of each exercise and build up. Do not train through sharp pain. Use an easier variation, or ask a qualified trainer to help with the movement.</p>
+        </section>
+
+        <section class="guide-section" id="consistency">
+          <h2><span class="sec-num">09</span> A routine that lasts</h2>
+          <h3>Cut down the number of decisions</h3>
+          <p>Put gym sessions in your calendar. Keep a short shopping list, a couple of repeat meals and a backup option for busy days. With ADHD, reminders and visible prompts are often more useful than expecting yourself to remember everything.</p>
+          <p>If you miss meals because you get distracted, set a reminder and keep easy food available. You do not have to earn food by finishing work or training first.</p>
+          <h3>Meal timing is a tool</h3>
+          <p>Choose times that help you eat regularly and manage hunger. You do not need to fast in order to lose fat. If delaying meals leaves you drained or overeating later, bring a meal or snack forward. A schedule should make the day easier.</p>
+          <h3>Have a smaller version of the plan</h3>
+          <p>On a difficult day, a short walk and a simple meal can keep the routine alive. If you miss a workout, start again at the next planned session. Do not let a missed day become a reason to abandon the week.</p>
+          <h3>Protect recovery</h3>
+          <p>Leave time to sleep and recover between hard sessions. If fatigue builds, performance drops or you are constantly hungry, review the deficit and the training load. Progress does not require feeling exhausted all the time.</p>
+          <h3>When you reach your goal</h3>
+          <p>Maintenance means eating enough to keep your new weight roughly stable. Keep the meals, movement and strength training that helped. Your energy needs may be lower than they were at a higher weight. <a href="#sources">[4]</a></p>
+          <p>Move towards your estimated maintenance intake and watch the trend over several weeks. Small increases can help you find the right level, but there is no special need to raise calories at a painfully slow rate. Expect normal fluctuations rather than one exact, permanent weight.</p>
+          <h3>Be realistic about the end result</h3>
+          <p>Losing a lot of weight can leave loose skin. More dieting is not automatically the answer, and no exercise can promise to remove it. My own journey has included loose skin too. Judge progress by health, strength and what you can do, not just how your stomach looks in a mirror.</p>
+        </section>
+
+        <section class="guide-section" id="first-month">
+          <h2><span class="sec-num">10</span> Your first month</h2>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <thead>
+                <tr><th>When</th><th>Focus</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Week 1</td><td>Record your usual food and movement. Choose two gym sessions and establish consistent progress checks.</td></tr>
+                <tr><td>Week 2</td><td>Use your starting food plan. Include protein at meals and add a manageable amount of walking.</td></tr>
+                <tr><td>Week 3</td><td>Repeat the basics. Record gym performance and notice where hunger or planning makes the routine harder.</td></tr>
+                <tr><td>Week 4</td><td>Review the trend and how you feel. Keep what is working. Make one small adjustment only if needed.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>A weekly check-in</h3>
+          <p>Use these prompts once a week. The aim is to make the next week easier, not to score yourself as good or bad.</p>
+          <div class="table-scroll">
+            <table class="guide-table">
+              <thead>
+                <tr><th>Question</th><th>Your notes</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>What does my weight or waist trend show?</td><td></td></tr>
+                <tr><td>How were hunger, energy and recovery?</td><td></td></tr>
+                <tr><td>Which meals and sessions worked well?</td><td></td></tr>
+                <tr><td>What made the plan difficult?</td><td></td></tr>
+                <tr><td>What is one useful change for next week?</td><td></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Keep coming back to the basics</h3>
+          <p>When fat loss is the goal, eat in a manageable deficit. Get enough protein. Train at a level you can recover from. Move regularly. Review the trend instead of reacting to a single day.</p>
+          <p>You do not need to get everything right from the start. You need a plan you can return to, and enough patience for repeated effort to count.</p>
+          <p>Follow the journey on Instagram: <a href="https://www.instagram.com/builtfromfat/" target="_blank" rel="noopener">@builtfromfat</a>.</p>
+        </section>
+
+        <section class="guide-section" id="sources">
+          <h2>Sources and useful links</h2>
+          <p>The personal story belongs to Built From Fat. The sources below support the general nutrition and activity guidance. The worked examples and starter routine are practical illustrations, not individual prescriptions. Links checked 1 December 2026.</p>
+          <ol class="guide-sources">
+            <li>
+              <strong>1. Calories and weight loss</strong>
+              <p>NHS Better Health. Explains energy balance, food tracking and reducing calorie intake. Used for the calorie principles in section 02.</p>
+              <p><a href="https://www.nhs.uk/better-health/lose-weight/calorie-counting/" target="_blank" rel="noopener">NHS calorie counting guidance</a></p>
+            </li>
+            <li>
+              <strong>2. Estimating energy needs</strong>
+              <p>NIDDK Body Weight Planner. An adult planning tool for calorie and activity estimates, with guidance on its limits.</p>
+              <p><a href="https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner" target="_blank" rel="noopener">NIDDK Body Weight Planner</a></p>
+            </li>
+            <li>
+              <strong>3. Protein and exercise</strong>
+              <p>Jäger R and colleagues. International Society of Sports Nutrition position stand: protein and exercise. <em>Journal of the International Society of Sports Nutrition</em>, 2017;14:20. Supports the protein range for healthy exercising adults in section 03.</p>
+              <p><a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noopener">Protein and exercise position stand</a></p>
+            </li>
+            <li>
+              <strong>4. Habits and maintenance</strong>
+              <p>NIDDK. Eating and Physical Activity to Lose or Maintain Weight. Covers sustainable eating, activity, setbacks and changing energy needs.</p>
+              <p><a href="https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/eating-physical-activity" target="_blank" rel="noopener">NIDDK eating and physical activity guidance</a></p>
+            </li>
+            <li>
+              <strong>5. Weekly activity</strong>
+              <p>NHS. Physical activity guidelines for adults aged 19 to 64. Supports the weekly aerobic and strengthening targets in section 07.</p>
+              <p><a href="https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/" target="_blank" rel="noopener">NHS adult physical activity guidelines</a></p>
+            </li>
+          </ol>
+
+          <div class="guide-disclaimer">
+            <h2>Please read</h2>
+            <p>This guide does not recommend research compounds for weight loss. Pepttaya products are for laboratory research use only and are not for human consumption. The weight change described here is a personal journey, not a product result.</p>
+            <p>Pepttaya Labs hosts this guide as a courtesy to Built From Fat. That is not evidence that any Pepttaya product caused the change described here.</p>
+          </div>
+
+          <p class="guide-back"><a href="index.html" class="btn btn-ghost">Back to Pepttaya Labs</a></p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Pepttaya logo" width="40" height="42">
+          <span>Pepttaya Labs</span>
+        </div>
+        <p class="disclaimer">All products are sold strictly for laboratory research use only. Not for human or veterinary use, and not for use as food, drugs, or cosmetics. Buyers are responsible for complying with the laws that apply where they are.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="guide.html">My Story &amp; Weight Loss Guide</a>
+          <a href="/workouts">My Current Workouts</a>
+          <a href="terms.html">Terms</a>
+          <a href="https://wa.me/447365234742" target="_blank" rel="noopener">WhatsApp +44 7365 234742</a>
+        </div>
+        <p class="copy">&copy; <span id="year">2026</span> Pepttaya Labs. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a class="floating-whatsapp" href="https://wa.me/447365234742" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+    <script src="gate.js"></script>
+  </body>
+</html>
